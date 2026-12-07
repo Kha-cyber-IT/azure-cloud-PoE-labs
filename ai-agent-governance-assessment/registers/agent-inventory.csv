@@ -1,0 +1,3 @@
+Agent_ID,Agent_Name,Business_Owner,Purpose,Data_Source,Data_Classification,Required_Access,Risk_Tier,Approval_Status,Evidence_Type
+AG-001,HR Assistant,Head of HR,Answer employee policy questions,hr-documents,Internal,Read HR documents,Pending,Pending,Simulated
+AG-002,Claims Assistant,Head of Claims,Assist with insurance claims,claims-documents,Confidential,Read authorised claims documents,Pending,Pending,Simulated

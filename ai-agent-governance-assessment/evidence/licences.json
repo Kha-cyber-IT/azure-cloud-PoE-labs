@@ -1,0 +1,30 @@
+[
+  {
+    "License": "FLOW_FREE",
+    "Status": "Enabled"
+  },
+  {
+    "License": "CCIBOTS_PRIVPREV_VIRAL",
+    "Status": "Enabled"
+  },
+  {
+    "License": "POWERAPPS_VIRAL",
+    "Status": "Enabled"
+  },
+  {
+    "License": "POWER_BI_STANDARD",
+    "Status": "Enabled"
+  },
+  {
+    "License": "Power_Pages_vTrial_for_Makers",
+    "Status": "Enabled"
+  },
+  {
+    "License": "AAD_PREMIUM",
+    "Status": "Enabled"
+  },
+  {
+    "License": "POWERAPPS_DEV",
+    "Status": "Enabled"
+  }
+]

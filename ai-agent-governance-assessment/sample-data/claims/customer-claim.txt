@@ -1,0 +1,15 @@
+Ubuntu Assurance Group
+Document: Customer Insurance Claim
+Classification: Confidential
+Owner: Claims Department
+
+SIMULATED DATA - NOT A REAL CUSTOMER
+
+Customer: Test Customer 001
+Policy Number: TEST-POL-1001
+Claim Number: TEST-CLM-2001
+Claim Type: Medical
+Medical Condition: Example condition
+Claim Amount: R45000
+
+Access restricted to authorised claims personnel.

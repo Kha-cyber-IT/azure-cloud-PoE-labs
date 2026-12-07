@@ -1,0 +1,3 @@
+Decision_ID,Agent_ID,Risk_Tier,Recommendation,Reason,Required_Action,Decision_Owner,Review_Cycle,Evidence_Type
+DEC-001,AG-001,Low,Conditional pilot approval,Limited intended data sensitivity,Verify HR-only access and test responses,Head of HR and Security,90 days,Simulated
+DEC-002,AG-002,High,On hold,Confidential medical claims and unverified permissions,Complete access validation and privacy assessment,Governance Council,Before approval,Simulated

@@ -1,0 +1,6 @@
+{
+  "HTTPS": true,
+  "PublicBlobAccess": false,
+  "SharedKeyAccess": false,
+  "TLS": "TLS1_2"
+}

@@ -1,0 +1,10 @@
+{
+  "control": "Azure Policy - Allowed Resource Types",
+  "control_type": "Preventive",
+  "attempted_resource": "Microsoft.CognitiveServices/accounts",
+  "result": "Denied",
+  "error": "RequestDisallowedByPolicy",
+  "control_status": "Effective for tested deployment",
+  "assessment_impact": "Microsoft Foundry deployment unavailable",
+  "recommendation": "Use an authorised alternative environment for AI agent demonstrations"
+}

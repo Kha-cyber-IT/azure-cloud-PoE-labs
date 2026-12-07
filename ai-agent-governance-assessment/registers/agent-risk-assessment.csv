@@ -1,0 +1,3 @@
+Agent_ID,Agent_Name,Likelihood,Impact,Risk_Score,Risk_Tier,Proposed_Decision
+AG-001,HR Assistant,1,2,2,Low,Conditional pilot approval
+AG-002,Claims Assistant,2,3,6,High,On hold pending access validation

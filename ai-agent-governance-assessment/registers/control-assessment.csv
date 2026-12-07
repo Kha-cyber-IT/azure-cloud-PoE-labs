@@ -1,0 +1,9 @@
+Control_ID,Requirement,Framework,Evidence,Status
+CTRL-001,Designated agent ownership,ISO 42001,Simulated agent inventory,Documented
+CTRL-002,Least privilege access,ISO 27001,Agent permissions not verified,Pending
+CTRL-003,Prohibit Shared Key authentication,ISO 27001,Azure authentication validation,Pass
+CTRL-004,Protect confidential customer information,UK GDPR Article 32,Authentication remediated but agent access unverified,Partial
+CTRL-005,Assess AI agent risks,NIST AI RMF,Simulated risk assessment,Documented
+CTRL-006,High-risk agent approval,ISO 42001,Proposed governance decision,Pending
+CTRL-007,Periodic access reviews,ISO 27001,90-day review policy,Pending
+CTRL-008,Data minimisation,UK GDPR Article 5,Simulated agent data requirements,Pending validation

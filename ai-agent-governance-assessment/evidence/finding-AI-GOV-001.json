@@ -1,0 +1,15 @@
+{
+  "finding_id": "AI-GOV-001",
+  "title": "Excessive access potential through Shared Key authentication",
+  "proposed_risk_rating": "High",
+  "evidence_type": "Actual Azure configuration test",
+  "data_type": "Simulated confidential insurance information",
+  "observed_result": "Shared Key authentication successfully listed HR and Claims documents",
+  "potential_impact": "Unauthorised access to confidential customer information",
+  "recommendation": "Disable Shared Key authentication and enforce scoped identity-based access",
+  "risk_owner": "Head of Information Security",
+  "status": "Remediated - authentication control",
+  "remediation": "Shared Key authentication disabled",
+  "validation": "Shared Key blocked; Entra access successful",
+  "outstanding_risk": "Individual agent permissions remain unverified"
+}

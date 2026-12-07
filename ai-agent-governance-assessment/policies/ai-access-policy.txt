@@ -1,0 +1,13 @@
+Ubuntu Assurance Group
+AI Agent Data Access Policy
+Status: Simulated client policy
+Version: 1.0
+
+1. All AI agents must have a designated business owner.
+2. Agents must only access information required for their purpose.
+3. HR agents must not access confidential customer claims.
+4. Claims agents must use restricted identity-based authentication.
+5. Shared Key authentication is prohibited.
+6. High-risk agents require governance council approval.
+7. Agent permissions must be reviewed every 90 days.
+8. Security findings must be remediated before production approval.
