@@ -1,7 +1,0 @@
-{
-  "HTTPS": true,
-  "PublicBlobAccess": false,
-  "PublicNetworkAccess": null,
-  "SharedKeyAccess": null,
-  "TLS": "TLS1_2"
-}

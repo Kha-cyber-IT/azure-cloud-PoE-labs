@@ -31,7 +31,3 @@ I have structured my learning to align with real-world roles. My first 50 days h
 <img src="https://i.postimg.cc/90kYVSYq/Screenshot-from-2026-01-12-16-24-12.png" width="800" alt="Roadmap" />
 
 Created by [Kha-cyber-IT](https://github.com/Kha-cyber-IT)
-
-## AI governance project
-
-[AI Agent Security and Governance Assessment](ai-agent-governance-assessment/) — Azure security testing, risk assessment and GRC reporting for a fictional insurer.
